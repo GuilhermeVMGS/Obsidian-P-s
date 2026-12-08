@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "eba03f14375a8540",
+        "id": "49e12e1af995d833",
         "type": "tabs",
         "children": [
           {
-            "id": "3b089846f10c45e3",
+            "id": "9ca660bbb9332737",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.Machine Learning/Aula 06 - 28-10-2026.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Aula 06 - 28-10-2026"
+              "title": "Nova aba"
             }
           }
         ]
@@ -83,8 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "ec1d534a2ebdad7f",
@@ -191,11 +186,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3b089846f10c45e3",
+  "active": "79679df3ebeebc67",
   "lastOpenFiles": [
-    "Pasted image 20261105214750.png",
-    "Imagens/00/Pasted image 20261105210530.png",
+    "Sem título.base",
+    "Imagens/03/Pasted image 20261208171043.png",
+    "Imagens/03/Pasted image 20261105214750.png",
+    "03. Redes Neurais Recorrentes e Transformadore/Aula 02 - 16-11-2026.md",
+    "03. Redes Neurais Recorrentes e Transformadore/Aula 01 - 09-11-2026.md",
     "00.Machine Learning/Aula 06 - 28-10-2026.md",
+    "Imagens/00/Pasted image 20261105210530.png",
     "00.Machine Learning/Aula 05 - 26-10-2026.md",
     "Imagens/00/Pasted image 20261105212924.png",
     "Imagens/00/Pasted image 20261105212828.png",
@@ -205,13 +204,10 @@
     "Imagens/00/Pasted image 20261105205425.png",
     "Imagens/00/Pasted image 20261105210428.png",
     "Imagens/00/Pasted image 20261105210155.png",
-    "Imagens/00/Pasted image 20261105205907.png",
-    "Imagens/00/Pasted image 20261105204033.png",
     "00.Machine Learning/Aula 03 - 05-10-2026.md",
     "01.Linguagem Natural/Aula 02 - 30-09-2026.md",
     "01.Linguagem Natural/Aula 01 - 23-09-2026.md",
     "01.Linguagem Natural/Aula 03 - 07-10-2026.md",
-    "Sem título.base",
     "Imagens/01",
     "Imagens/00/Sem título",
     "00.Machine Learning/Aula 02 - 28-09-2026.md",
