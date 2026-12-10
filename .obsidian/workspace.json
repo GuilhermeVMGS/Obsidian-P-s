@@ -11,10 +11,14 @@
             "id": "9ca660bbb9332737",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "03. Redes Neurais Recorrentes e Transformadore/Aula 02 - 16-11-2026.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Aula 02 - 16-11-2026"
             }
           }
         ]
@@ -79,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "ec1d534a2ebdad7f",
@@ -186,8 +191,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "79679df3ebeebc67",
+  "active": "9ca660bbb9332737",
   "lastOpenFiles": [
+    "Pasted image 20261210144621.png",
+    "Pasted image 20261210144356.png",
     "Sem título.base",
     "Imagens/03/Pasted image 20261208171043.png",
     "Imagens/03/Pasted image 20261105214750.png",
@@ -203,7 +210,6 @@
     "00.Machine Learning/Aula 04 - 19-10-2026.md",
     "Imagens/00/Pasted image 20261105205425.png",
     "Imagens/00/Pasted image 20261105210428.png",
-    "Imagens/00/Pasted image 20261105210155.png",
     "00.Machine Learning/Aula 03 - 05-10-2026.md",
     "01.Linguagem Natural/Aula 02 - 30-09-2026.md",
     "01.Linguagem Natural/Aula 01 - 23-09-2026.md",
