@@ -11,12 +11,14 @@
             "id": "efdbdc5d4b11dbff",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Imagens/02/Pasted image 20261214122157.png"
+                "file": "02. Arquiteturas de Deep Learning/Aula 01 - 04-11-2026.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261214122157"
+              "icon": "lucide-file",
+              "title": "Aula 01 - 04-11-2026"
             }
           }
         ]
@@ -81,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "ec1d534a2ebdad7f",
@@ -188,22 +191,22 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "79679df3ebeebc67",
+  "active": "efdbdc5d4b11dbff",
   "lastOpenFiles": [
-    "02. Arquiteturas de Deep Learning/Aula 03 - 25-11-2026.md",
-    "Imagens/02",
     "02. Arquiteturas de Deep Learning/Aula 02 - 18-11-2026.md",
     "02. Arquiteturas de Deep Learning/Aula 01 - 04-11-2026.md",
-    "Imagens/02/Pasted image 20261214124348.png",
-    "Imagens/02/Pasted image 20261214124316.png",
-    "Imagens/02/Pasted image 20261214123825.png",
-    "Imagens/02/Pasted image 20261214123817.png",
-    "Imagens/02/Pasted image 20261214123707.png",
-    "Imagens/02/Pasted image 20261214123456.png",
-    "Imagens/02/Pasted image 20261214123252.png",
-    "Imagens/02/Pasted image 20261214123211.png",
-    "Imagens/02/Pasted image 20261214123145.png",
-    "Imagens/02/Pasted image 20261214122449.png",
+    "Pasted image 20261214130259.png",
+    "Pasted image 20261214130229.png",
+    "Pasted image 20261214125726.png",
+    "Pasted image 20261214125650.png",
+    "Pasted image 20261214125620.png",
+    "Pasted image 20261214125030.png",
+    "Pasted image 20261214125029.png",
+    "Pasted image 20261214124959.png",
+    "Pasted image 20261214124949.png",
+    "Pasted image 20261214124929.png",
+    "02. Arquiteturas de Deep Learning/Aula 03 - 25-11-2026.md",
+    "Imagens/02",
     "03. Redes Neurais Recorrentes e Transformadore/Aula 01 - 09-11-2026.md",
     "03. Redes Neurais Recorrentes e Transformadore/Aula 03 - 23-11-2026.md",
     "03. Redes Neurais Recorrentes e Transformadore/Aula 02 - 16-11-2026.md",
